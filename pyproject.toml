@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cookielint"
+version = "1.0.0"
+description = "Lint a Set-Cookie header for the Secure, HttpOnly, SameSite, and cookie-prefix rules"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "RawNuke" }]
+
+[project.scripts]
+cookielint = "cookielint.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["cookielint*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
